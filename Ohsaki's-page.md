@@ -1,1 +1,1 @@
-ohsakiのpageです．
+AIITのohsakiです．よろしくお願いします．
